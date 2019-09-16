@@ -12,3 +12,4 @@ The Gollum event is the name of the event in GitHub that is fired whenever a pag
 
 Testing Webhook
 More Webhook
+Should fail
